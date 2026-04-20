@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🏃 Fitness Tracker</h1>
+
+    <button class="toggle" onclick="toggleDark()">🌙 Toggle Mode</button>
+
+    <div class="form">
+        <input type="text" id="activity" placeholder="Activity">
+        <input type="number" id="calories" placeholder="Calories">
+        <input type="date" id="date">
+        <button onclick="addActivity()">Add</button>
+    </div>
+
+    <h2>Total Calories: <span id="total">0</span></h2>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+
+    <ul id="list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
